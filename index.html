@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WN STUDIO | DESIGNER</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500&family=Poppins:wght@400;600&display=swap');
+
+    :root {
+      --bg: #000000;
+      --card: #0d0d0d;
+      --accent: #b91c1c;
+      --accent2: #ef4444;
+      --text: #f1f1f1;
+      --muted: #a1a1aa;
+      --radius: 16px;
+      --shadow: 0 4px 20px rgba(255,0,0,0.2);
+    }
+    
+    body {
+      background: linear-gradient(180deg, #000000 0%, #1a0000 100%);
+      color: var(--text);
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      font-family: "Poppins", sans-serif;
+    }
+
+    .container {
+      background: var(--card);
+      padding: 40px 32px;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      width: 90%;
+      max-width: 420px;
+      text-align: center;
+    }
+
+    .logo {
+      font-family: "Orbitron", sans-serif;
+      font-size: 1.8rem;
+      color: var(--accent2);
+      text-shadow: 0 0 10px rgba(239,68,68,0.8), 0 0 20px rgba(185,28,28,0.5);
+      margin-bottom: 6px;
+      letter-spacing: 1px;
+      user-select: none;
+    }
+
+    p.subtitle {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-bottom: 20px;
+    }
+
+    .buttons {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+
+    a.btn {
+      text-decoration: none;
+      color: white;
+      background: linear-gradient(90deg, var(--accent), var(--accent2));
+      padding: 12px;
+      border-radius: 12px;
+      font-weight: 600;
+      transition: 0.2s ease;
+      box-shadow: 0 0 8px rgba(239,68,68,0.4);
+      display: inline-block;
+    }
+
+    a.btn:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 12px rgba(239,68,68,0.6);
+    }
+
+    .socials {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    .spotify {
+      margin-top: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    iframe {
+      border-radius: 12px;
+      border: none;
+      width: 100%;
+      height: 80px;
+    }
+
+    footer {
+      margin-top: 28px;
+      color: var(--muted);
+      font-size: 0.75rem;
+    }
+
+    /* LOGO ANIMADA */
+    @keyframes piscarVermelho {
+      0%, 100% {
+        color: #ff4d4d;
+        text-shadow: 0 0 6px #ff0000, 0 0 12px #ff0000;
+      }
+      50% {
+        color: #ff0000;
+        text-shadow: 0 0 2px #660000, 0 0 4px #660000;
+      }
+    }
+
+    .logo-animada {
+      font-family: "Orbitron", sans-serif;
+      font-size: 2.4rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      animation: piscarVermelho 2s infinite ease-in-out;
+      user-select: none;
+      margin-bottom: 10px;
+      text-align: center;
+      transition: 0.3s ease;
+    }
+
+    /* CURSOR VERMELHO */
+    .cursor {
+      width: 20px;
+      height: 20px;
+      border: 2px solid red;
+      border-radius: 50%;
+      position: fixed;
+      pointer-events: none;
+      transform: translate(-50%, -50%);
+      transition: transform 0.05s ease;
+      z-index: 9999;
+    }
+
+    /* NEVE */
+    .snowflake {
+      position: fixed;
+      top: -10px;
+      color: white;
+      font-size: 1em;
+      user-select: none;
+      pointer-events: none;
+      animation: cair linear infinite;
+      z-index: 9999;
+    }
+
+    @keyframes cair {
+      0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(100vh) rotate(360deg);
+        opacity: 0.3;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1 class="logo-animada">WN DESIGNER</h1>
+    <p class="subtitle">DEISGNER 🎨</p>
+
+    <div class="buttons">
+      <a class="btn" href="https://discord.gg/NC7BNTgavd" target="_blank">ACESSE NOSSO (Discord)</a>
+    </div>
+
+    <div class="spotify">
+      <iframe src="https://open.spotify.com/embed/track/3FQKw4SvHmlYIsUbmJDVjG?utm_source=generator&theme=0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+      <iframe src="https://open.spotify.com/embed/track/5Vb1jRV5GdwQM1VPQzDhdr?utm_source=generator&theme=0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+      <iframe src="https://open.spotify.com/embed/track/1ZdNxrONzkrBkc8vTCED6j?utm_source=generator&theme=0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+    </div>
+
+    <footer>
+      © 2025 LIPEE • Todos os direitos reservados
+    </footer>
+  </div>
+
+  <!-- CURSOR VERMELHO -->
+  <div class="cursor"></div>
+  <script>
+  const cursor = document.querySelector(".cursor");
+  document.addEventListener("mousemove", e => {
+    cursor.style.left = e.clientX + "px";
+    cursor.style.top = e.clientY + "px";
+  });
+  </script>
+
+  <!-- NEVE BRANCA -->
+  <script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const snowflakes = 35;
+    for (let i = 0; i < snowflakes; i++) {
+      const floco = document.createElement("div");
+      floco.classList.add("snowflake");
+      floco.textContent = "❄";
+      floco.style.left = Math.random() * 100 + "vw";
+      floco.style.fontSize = Math.random() * 12 + 8 + "px";
+      floco.style.animationDuration = Math.random() * 5 + 5 + "s";
+      floco.style.opacity = Math.random() * 0.9 + 0.1;
+      floco.style.animationDelay = Math.random() * 5 + "s";
+      document.body.appendChild(floco);
+    }
+  });
+  </script>
+
+  <!-- 🔊 SOM AO CLICAR NOS BOTÕES -->
+  <audio id="clickSound" src="https://www.soundjay.com/buttons/sounds/button-10.mp3" preload="auto"></audio>
+  <script>
+    const clickSound = document.getElementById('clickSound');
+    document.querySelectorAll('.btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        clickSound.currentTime = 0;
+        clickSound.play();
+      });
+    });
+  </script>
+
+</body>
+</html>
